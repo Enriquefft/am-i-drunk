@@ -10,7 +10,7 @@ export = "poetry_plugin_export.plugins:ExportApplicationPlugin"
 
 [tool.poetry.dependencies]
 python = "^3.11"
-pillow = "^10.2.0"
+pillow = "^12.1.1"
 ice = "^0.0.2"
 
 [tool.poetry.group.dev.dependencies]
